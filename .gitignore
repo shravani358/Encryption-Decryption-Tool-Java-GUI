@@ -1,0 +1,33 @@
+# Compiled Java classes
+out/
+bin/
+build/
+*.class
+
+# Packaged JAR (build it locally, don't commit binaries)
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated encrypted/decrypted test output (keep folders, ignore contents)
+encrypted_files/*
+!encrypted_files/.gitkeep
+decrypted_files/*
+!decrypted_files/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Never commit real secrets
+*.key
+*.pem
+secrets.txt
