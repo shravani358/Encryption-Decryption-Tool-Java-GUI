@@ -1,0 +1,10 @@
+This is a sample text file used ONLY to demonstrate file encryption
+and decryption in the Encryption Decryption Tool.
+
+Do not put any real, private, or sensitive information in this file.
+It exists purely so graders / reviewers / GitHub visitors can test the
+"Encrypt File" and "Decrypt File" buttons without needing their own file.
+
+Sample line with numbers: 12345
+Sample line with symbols: !@#$%^&*()
+Sample line with unicode: héllo world, 世界, mundo
